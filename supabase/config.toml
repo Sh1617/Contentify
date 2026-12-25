@@ -1,0 +1,17 @@
+project_id = "zgegkasrzivpzhvrfswv"
+
+[auth]
+enabled = true
+
+[auth.email]
+enable_signup = true
+enable_confirmations = false
+
+[functions.optimize-resume]
+verify_jwt = true
+
+[functions.compile-latex]
+verify_jwt = false
+
+[functions.admin]
+verify_jwt = true

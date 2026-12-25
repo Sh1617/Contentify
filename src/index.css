@@ -1,0 +1,96 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Definition of the design system. All colors, gradients, fonts, etc should be defined here. 
+All colors MUST be HSL.
+*/
+
+@layer base {
+  :root {
+    /* Paytm-inspired color scheme */
+    --background: 210 30% 98%;
+    --foreground: 210 90% 8%;
+
+    --card: 0 0% 100%;
+    --card-foreground: 210 90% 8%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 210 90% 8%;
+
+    /* Paytm deep blue primary */
+    --primary: 210 100% 22%;
+    --primary-foreground: 0 0% 100%;
+
+    /* Lighter blue accent */
+    --secondary: 210 60% 92%;
+    --secondary-foreground: 210 100% 22%;
+
+    --muted: 210 30% 95%;
+    --muted-foreground: 210 20% 45%;
+
+    /* Bright blue for CTAs */
+    --accent: 210 100% 50%;
+    --accent-foreground: 0 0% 100%;
+
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 210 30% 88%;
+    --input: 210 30% 88%;
+    --ring: 210 100% 50%;
+
+    --radius: 0.75rem;
+
+    /* Hero gradient colors */
+    --gradient-from: 210 100% 22%;
+    --gradient-to: 210 100% 35%;
+    
+    /* Smooth transitions */
+    --transition-smooth: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    
+    /* Elegant shadows */
+    --shadow-elegant: 0 10px 40px -15px hsl(210 100% 22% / 0.2);
+    --shadow-card: 0 4px 20px -4px hsl(210 100% 22% / 0.1);
+  }
+
+  .dark {
+    --background: 210 90% 8%;
+    --foreground: 210 30% 98%;
+
+    --card: 210 80% 10%;
+    --card-foreground: 210 30% 98%;
+
+    --popover: 210 80% 10%;
+    --popover-foreground: 210 30% 98%;
+
+    --primary: 210 100% 50%;
+    --primary-foreground: 210 90% 8%;
+
+    --secondary: 210 40% 18%;
+    --secondary-foreground: 210 30% 98%;
+
+    --muted: 210 40% 18%;
+    --muted-foreground: 210 30% 70%;
+
+    --accent: 210 100% 50%;
+    --accent-foreground: 0 0% 100%;
+
+    --destructive: 0 62.8% 30.6%;
+    --destructive-foreground: 210 30% 98%;
+
+    --border: 210 40% 18%;
+    --input: 210 40% 18%;
+    --ring: 210 100% 50%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+  }
+}
